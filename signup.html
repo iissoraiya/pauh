@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intersex Life</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="media/logo.png" alt="Logo">
+        <h1>Intersex Life</h1>
+    </header>
+    <main>
+        <form onsubmit="return validateForm()">
+            <label for="fName">Full Name:</label>
+            <input type="text" id="fName" name="fName"><span id="errorSpan1"></span><br><br>
+            <label for="bDay">Birth Date:</label>
+            <input type="date" id="bDay" name="bDay"><span id="errorSpan2"></span><br><br>
+            <p>Sex:</p>
+            <input type="radio" id="male" name="sex" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="sex" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="sex" value="other">
+            <label for="other">Other/Prefer not to say</label><span id="errorSpan3"></span><br><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><span id="errorSpan4"></span><br><br>
+            <label for="uName">Username:</label>
+            <input type="text" id="uName" name="uName"><span id="errorSpan5"></span><br><br>
+            <label for="pWord">Password:</label>
+            <input type="password" id="pWord" name="pWord"><span id="errorSpan6"></span><br><br>
+            <label for="cPWord">Confirm Password:</label>
+            <input type="password" id="cPWord" name="cPWord"><span id="errorSpan7"></span><br><br>
+            <p>To what level are you educated about intersex?</p>
+            <select name="education" id="education">
+                <option value="Very educated">Very educated</option>
+                <option value="Somewhat educated">Somewhat educated</option>
+                <option value="Not at all educated">Not at all educated</option>
+            </select>
+            <p>Are you interested in learning more about intersex?</p>
+            <input type="radio" id="Yes" name="interest" value="Yes">
+            <label for="Yes">Yes</label>
+            <input type="radio" id="Maybe" name="interest" value="Maybe">
+            <label for="Maybe">Maybe</label>
+            <input type="radio" id="No" name="interest" value="No">
+            <label for="No">No</label><span id="errorSpan8"></span><br>
+            <p>If you are intersex, are you willing to share and publicize your experiences as an intersex individual?</p>
+            <input type="radio" id="Yes" name="sharing" value="Yes">
+            <label for="Yes">Yes</label>
+            <input type="radio" id="No" name="sharing" value="No">
+            <label for="No">No</label><span id="errorSpan9"></span><br>
+            <p>Thank you so much for signing up!</p>
+            <button type="submit">Submit</button><br><br>
+            <a href="https://iissoraiya.github.io/overdue/htdocs/donate.html">Back to Home</a>
+        </form>
+    </main>
+    
+    <script src="script.js"></script>
+
+    <footer>
+        <div class="fsection">
+            <p>josephinejoy.torrena@intersex.ph</p>
+            <div class="facebook"></div>
+            <div class="twitter"></div>
+            <div class="instagram"></div>
+        </div>
+        <div class="fsection">
+            <p>Share This:</p>
+            <div class="facebook"></div>
+            <div class="twitter"></div>
+            <div class="instagram"></div>
+        </div>
+    </footer>   
+</body>
+</html>

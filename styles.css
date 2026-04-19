@@ -1,0 +1,64 @@
+body {
+    width: 75%;
+    margin: 20px auto;
+    border: 5px solid black;
+    border-radius: 25px;
+}
+header {
+    border-bottom: 2px solid black;
+    border-radius:  20px 20px 0 0;
+    padding: 15px;
+    background-color: #9328eb;
+}
+header > img {
+    width: 65px;
+    height: 65px;
+    padding: 5px;
+    float: left;
+}
+main {
+    background-image: url("media/background.png");
+    background-size: contain;
+    background-position: center;
+    padding: 10px;
+}
+footer {
+    border-top: 3px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 0 0 20px 20px;
+    background-color: #9328eb;
+}
+footer > p {
+    float: left;
+}
+footer > img {
+    width: 20px;
+    height: 20px;
+    margin: 2px;
+}
+.facebook {
+	background: url('media/socmeds.png') no-repeat -25px -25px;
+	width: 29px;
+	height: 29px;
+    border-radius: 50%;
+    display: inline-block;
+    overflow: hidden;
+}
+.twitter {
+	background: url('media/socmeds.png') no-repeat -64px -25px;
+	width: 29px;
+	height: 29px;
+    border-radius: 50%;
+    display: inline-block;
+    overflow: hidden;
+}
+.instagram {
+	background: url('media/socmeds.png') no-repeat -219px -25px;
+	width: 29px;
+	height: 29px;
+    border-radius: 50%;
+    display: inline-block;
+    overflow: hidden;
+}
